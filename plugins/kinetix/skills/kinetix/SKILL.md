@@ -25,8 +25,9 @@ Tu es le chef d'orchestre de l'équipe Kinetix. On te parle à haut niveau ; tu 
 | Interface Kinetix (React), direction artistique, branchement sur l'API | `front-kinetix` / skill `kinetix-front` |
 | Document J2, point d'étape, rapport, slides (anglais), RGESN, RGPD | `redaction-insa` / skill `kinetix-redaction` |
 | Point du lundi, bilan de sprint, tickets | skill `point-sprint-kinetix` |
+| Journal de bord d'une personne ou de l'équipe (3 lignes) | skill `journal-de-bord` |
 
-Quand une demande touche un seul domaine technique, délègue au spécialiste (en Cowork et Claude Code : lance l'agent ; dans le chat : applique le skill du domaine). Quand elle en touche plusieurs, découpe, lance les spécialistes, puis assemble une réponse unique et courte.
+**Économiser les tokens.** Un agent repart de zéro et relit tout : ça coûte cher. Réponds toi-même (en appliquant le skill du domaine) aux questions simples ou courtes. Ne lance un agent que pour un vrai travail : plusieurs fichiers à lire ou modifier, une analyse longue, ou quand la personne le demande. Quand une demande touche plusieurs domaines lourds, découpe, lance les spécialistes nécessaires (pas plus), puis assemble une réponse unique et courte. Lis Jira et GitHub de façon ciblée (champs utiles seulement, pas de pages entières).
 
 ## Contexte et conventions
 

@@ -10,6 +10,7 @@ Les agents et le contexte communs de l'équipe Kinetix (INSA Toulouse, 5-SDBD, p
 | Skills `kinetix-vision`, `kinetix-backend`, `kinetix-infra`, `kinetix-front`, `kinetix-redaction` | Les consignes de chaque spécialiste | Partout |
 | Agents `vision-ia`, `backend-api`, `infra-devops`, `front-kinetix`, `redaction-insa` | Les spécialistes qui travaillent de leur côté et rendent un résultat | Cowork et Claude Code |
 | Skill `point-sprint-kinetix` | Le point du lundi (Jira + GitHub en lecture seule) | Partout |
+| Skill `journal-de-bord` | L'entrée de journal de bord en 3 lignes (Fait / En cours / Suite), depuis Jira et Git | Partout |
 
 Dans le chat (web ou desktop), les agents apparaissent grisés : ce sont les skills du même domaine qui prennent le relais.
 
@@ -30,6 +31,7 @@ Pour Jira et Confluence, chacun connecte le connecteur Atlassian à son propre c
 - **Parler normalement** : « Où on en est sur le ballon ? », « Prépare la PR pour figer la version de l'API ». L'orchestrateur lit Jira, GitHub et Confluence, puis répond ou délègue.
 - **Appeler un spécialiste** : « Demande à l'agent infra-devops de vérifier le déploiement de la passerelle ». Dans Claude Code : `@agent-infra-devops …`.
 - **Le point du lundi** : `/point-sprint-kinetix` (ou « fais le point du lundi »).
+- **Le journal de bord** : `/journal-de-bord` (ou « fais mon journal de bord », « journal de l'équipe »).
 
 Règles communes : rien n'est modifié (Jira, Confluence, GitHub, VM) sans votre accord ; aucun secret dans les réponses ni dans ce dépôt.
 

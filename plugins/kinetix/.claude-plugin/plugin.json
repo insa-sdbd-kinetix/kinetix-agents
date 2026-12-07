@@ -1,6 +1,6 @@
 {
   "name": "kinetix",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Orchestrateur, contexte commun et agents techniques du projet Kinetix (analyse vidéo de sport, INSA Toulouse 5-SDBD).",
   "author": {
     "name": "Team 2 Kinetix"
